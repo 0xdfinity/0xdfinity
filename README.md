@@ -15,7 +15,7 @@
 ## Latest commits
 
 <!--START_SECTION:latest-commits-->
-- [0xdfinity/BuildAmNowCommunity](https://github.com/0xdfinity/BuildAmNowCommunity): Submission flow: issue forms, link checks, pass records, catalog ([c733c73](https://github.com/0xdfinity/BuildAmNowCommunity/commit/c733c73b2988e47423f4e26918909ae287bc8938), 2026-12-07)
+- [0xdfinity/BuildAmNowCommunity](https://github.com/0xdfinity/BuildAmNowCommunity): Records flow: platform-written submissions, reviewer verdicts, rubric and val... ([a059eaf](https://github.com/0xdfinity/BuildAmNowCommunity/commit/a059eaf48a0722ee9a138dd50062ae798782a145), 2026-12-08)
 - [0xdfinity/boss](https://github.com/0xdfinity/boss): Add public-market integration: search real NEAR agents, draft real hires ([16a285d](https://github.com/0xdfinity/boss/commit/16a285d495a45ce0613a631afe6c53f747494e55), 2026-11-12)
 - [0xdomina/macham](https://github.com/0xdomina/macham): docs: point the quick-start clone at the public submission repo ([69076b6](https://github.com/0xdomina/macham/commit/69076b64e5d647584632b1bc1aeb5447bc4cc7b6), 2026-11-11)
 <!--END_SECTION:latest-commits-->
