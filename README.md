@@ -15,9 +15,9 @@
 ## Latest commits
 
 <!--START_SECTION:latest-commits-->
-- [0xdfinity/BuildAmNowCommunity](https://github.com/0xdfinity/BuildAmNowCommunity): Records flow: platform-written submissions, reviewer verdicts, rubric and val... ([a059eaf](https://github.com/0xdfinity/BuildAmNowCommunity/commit/a059eaf48a0722ee9a138dd50062ae798782a145), 2026-12-08)
+- [0xdfinity/BuildAmNowCommunity](https://github.com/0xdfinity/BuildAmNowCommunity): Remove e2e test record ([7f4762c](https://github.com/0xdfinity/BuildAmNowCommunity/commit/7f4762cb27653cdf6fae0bf406c254c0716b39b9), 2026-12-12)
+- [0xdfinity/vinalize](https://github.com/0xdfinity/vinalize): Point the README at the blog and the new app pages ([38cf23b](https://github.com/0xdfinity/vinalize/commit/38cf23b21387761cdc72a76b5f2d7aa31b723842), 2026-12-12)
 - [0xdfinity/boss](https://github.com/0xdfinity/boss): Add public-market integration: search real NEAR agents, draft real hires ([16a285d](https://github.com/0xdfinity/boss/commit/16a285d495a45ce0613a631afe6c53f747494e55), 2026-11-12)
-- [0xdomina/macham](https://github.com/0xdomina/macham): docs: point the quick-start clone at the public submission repo ([69076b6](https://github.com/0xdomina/macham/commit/69076b64e5d647584632b1bc1aeb5447bc4cc7b6), 2026-11-11)
 <!--END_SECTION:latest-commits-->
 
 ---
