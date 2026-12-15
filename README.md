@@ -15,9 +15,9 @@
 ## Latest commits
 
 <!--START_SECTION:latest-commits-->
-- [0xdfinity/BuildAmNowCommunity](https://github.com/0xdfinity/BuildAmNowCommunity): Remove e2e test record ([7f4762c](https://github.com/0xdfinity/BuildAmNowCommunity/commit/7f4762cb27653cdf6fae0bf406c254c0716b39b9), 2026-12-12)
-- [0xdfinity/vinalize](https://github.com/0xdfinity/vinalize): Point the README at the blog and the new app pages ([38cf23b](https://github.com/0xdfinity/vinalize/commit/38cf23b21387761cdc72a76b5f2d7aa31b723842), 2026-12-12)
-- [0xdfinity/boss](https://github.com/0xdfinity/boss): Add public-market integration: search real NEAR agents, draft real hires ([16a285d](https://github.com/0xdfinity/boss/commit/16a285d495a45ce0613a631afe6c53f747494e55), 2026-11-12)
+- [0xdfinity/cipher-city](https://github.com/0xdfinity/cipher-city): Update README.md ([c977e16](https://github.com/0xdfinity/cipher-city/commit/c977e16f79219826259c6553562e549e2365450f), 2026-12-14)
+- [0xdfinity/BuildAmNowCommunity](https://github.com/0xdfinity/BuildAmNowCommunity): Remove e2e test record ([07dcd89](https://github.com/0xdfinity/BuildAmNowCommunity/commit/07dcd89af21a610f116bd4817922baeb60116b43), 2026-12-14)
+- [Sypher3Labs/edqorta-shared](https://github.com/Sypher3Labs/edqorta-shared): build: ship dist so consumers can install a plain https tarball ([5c9e9a2](https://github.com/Sypher3Labs/edqorta-shared/commit/5c9e9a281464d10e3ea708b84541c8b3289615ff), 2026-12-12)
 <!--END_SECTION:latest-commits-->
 
 ---
