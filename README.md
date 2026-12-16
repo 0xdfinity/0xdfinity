@@ -15,9 +15,9 @@
 ## Latest commits
 
 <!--START_SECTION:latest-commits-->
+- [Sypher3Labs/edqorta-shared](https://github.com/Sypher3Labs/edqorta-shared): chore(api): sync canonical schema from mobile and rebuild dist ([72e2f53](https://github.com/Sypher3Labs/edqorta-shared/commit/72e2f53eb8deae2abc25768720f46c64a0ceb18d), 2026-12-15)
 - [0xdfinity/cipher-city](https://github.com/0xdfinity/cipher-city): Update README.md ([c977e16](https://github.com/0xdfinity/cipher-city/commit/c977e16f79219826259c6553562e549e2365450f), 2026-12-14)
 - [0xdfinity/BuildAmNowCommunity](https://github.com/0xdfinity/BuildAmNowCommunity): Remove e2e test record ([07dcd89](https://github.com/0xdfinity/BuildAmNowCommunity/commit/07dcd89af21a610f116bd4817922baeb60116b43), 2026-12-14)
-- [Sypher3Labs/edqorta-shared](https://github.com/Sypher3Labs/edqorta-shared): build: ship dist so consumers can install a plain https tarball ([5c9e9a2](https://github.com/Sypher3Labs/edqorta-shared/commit/5c9e9a281464d10e3ea708b84541c8b3289615ff), 2026-12-12)
 <!--END_SECTION:latest-commits-->
 
 ---
