@@ -15,7 +15,7 @@
 ## Latest commits
 
 <!--START_SECTION:latest-commits-->
-- [Sypher3Labs/edqorta-shared](https://github.com/Sypher3Labs/edqorta-shared): chore(api): sync canonical schema from mobile and rebuild dist ([72e2f53](https://github.com/Sypher3Labs/edqorta-shared/commit/72e2f53eb8deae2abc25768720f46c64a0ceb18d), 2026-12-15)
+- [Sypher3Labs/edqorta-shared](https://github.com/Sypher3Labs/edqorta-shared): feat(schema): sync the API contract from the regenerated mobile types ([c721ff3](https://github.com/Sypher3Labs/edqorta-shared/commit/c721ff321ccf79fc6c682449eb63f924ba62b5c9), 2026-12-17)
 - [0xdfinity/cipher-city](https://github.com/0xdfinity/cipher-city): Update README.md ([c977e16](https://github.com/0xdfinity/cipher-city/commit/c977e16f79219826259c6553562e549e2365450f), 2026-12-14)
 - [0xdfinity/BuildAmNowCommunity](https://github.com/0xdfinity/BuildAmNowCommunity): Remove e2e test record ([07dcd89](https://github.com/0xdfinity/BuildAmNowCommunity/commit/07dcd89af21a610f116bd4817922baeb60116b43), 2026-12-14)
 <!--END_SECTION:latest-commits-->
